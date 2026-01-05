@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationTestNG">
+
+  <test name="FirstTEST">
+
+    <classes>
+
+      <class name="firsttestngprogram.LoginScenario"/>
+      <class name="PracticetestNG.PracticeAssertion"/>
+      <class name="testngasserts.TestNGAssert"/>
+      <class name="testngasserts.TestNGAssert2"/>
+      <class name="firsttestngprogram.MyFirstTestNG"/>
+      <class name="testngasserts.TestNGDependency"/>
+      <class name="PracticetestNG.test1class"/>
+
+    </classes>
+
+  </test> 
+
+</suite> 

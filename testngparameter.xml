@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<test thread-count="5" name="TestonFF">
+
+		<parameter name="Browser" value="Firefox"></parameter>
+		<parameter name="Env" value="https://freelance-learn-automation.vercel.app/login"></parameter>
+
+		<classes>
+
+			<class name="parametersintestng.ParameterDemo" />
+
+		</classes>
+
+	</test>
+
+
+	<test thread-count="5" name="TestonChrome">
+
+		<parameter name="Browser" value="Chrome"></parameter>
+		<parameter name="Env" value="https://freelance-learn-automation.vercel.app/login"></parameter>
+
+		<classes>
+
+			<class name="parametersintestng.ParameterDemo" />
+
+		</classes>
+
+	</test>
+
+</suite> 

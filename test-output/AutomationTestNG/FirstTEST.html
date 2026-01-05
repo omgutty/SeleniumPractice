@@ -1,0 +1,332 @@
+<html>
+<head>
+<title>TestNG:  FirstTEST</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>FirstTEST</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>15/4/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Nov 21 15:03:57 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>0 seconds (149 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testngasserts.TestNGAssert.testAssert1()'><b>testAssert1</b><br>Test class: testngasserts.TestNGAssert</td>
+<td><div><pre>java.lang.AssertionError: Values Did Not Match expected [10] but found [11]
+	at testngasserts.TestNGAssert.testAssert1(TestNGAssert.java:18)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace375457936", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace375457936'><pre>java.lang.AssertionError: Values Did Not Match expected [10] but found [11]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+	at org.testng.Assert.assertEquals(Assert.java:132)
+	at org.testng.Assert.assertEquals(Assert.java:1431)
+	at org.testng.Assert.assertEquals(Assert.java:1395)
+	at testngasserts.TestNGAssert.testAssert1(TestNGAssert.java:18)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>testngasserts.TestNGAssert@1d296da</td></tr>
+<tr>
+<td title='testngasserts.TestNGAssert2.testAssert1()'><b>testAssert1</b><br>Test class: testngasserts.TestNGAssert2</td>
+<td><div><pre>java.lang.AssertionError: The following asserts failed:
+	expected [10] but found [12],
+	expected [Java] but found [Selenium],
+	expected [true] but found [false]
+	at testngasserts.TestNGAssert2.testAssert1(TestNGAssert2.java:30)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace259219561", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace259219561'><pre>java.lang.AssertionError: The following asserts failed:
+	expected [10] but found [12],
+	expected [Java] but found [Selenium],
+	expected [true] but found [false]
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+	at testngasserts.TestNGAssert2.testAssert1(TestNGAssert2.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>testngasserts.TestNGAssert2@7c7a06ec</td></tr>
+<tr>
+<td title='testngasserts.TestNGAssert.testAssert3()'><b>testAssert3</b><br>Test class: testngasserts.TestNGAssert</td>
+<td><div><pre>java.lang.AssertionError: Status mismatch expected [false] but found [true]
+	at testngasserts.TestNGAssert.testAssert3(TestNGAssert.java:40)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1409154977", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1409154977'><pre>java.lang.AssertionError: Status mismatch expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at testngasserts.TestNGAssert.testAssert3(TestNGAssert.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>testngasserts.TestNGAssert@1d296da</td></tr>
+<tr>
+<td title='testngasserts.TestNGAssert.testAssert2()'><b>testAssert2</b><br>Test class: testngasserts.TestNGAssert</td>
+<td><div><pre>java.lang.AssertionError: Status mismatch expected [true] but found [false]
+	at testngasserts.TestNGAssert.testAssert2(TestNGAssert.java:30)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace943454742", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace943454742'><pre>java.lang.AssertionError: Status mismatch expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at testngasserts.TestNGAssert.testAssert2(TestNGAssert.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>0</td>
+<td>testngasserts.TestNGAssert@1d296da</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testngasserts.TestNGDependency.loginApp()'><b>loginApp</b><br>Test class: testngasserts.TestNGDependency</td>
+<td></td>
+<td>0</td>
+<td>testngasserts.TestNGDependency@557caf28</td></tr>
+<tr>
+<td title='PracticetestNG.PracticeAssertion.verifytitle()'><b>verifytitle</b><br>Test class: PracticetestNG.PracticeAssertion<br>Test method: test of Logout</td>
+<td></td>
+<td>0</td>
+<td>PracticetestNG.PracticeAssertion@28701274</td></tr>
+<tr>
+<td title='firsttestngprogram.LoginScenario.addToCart()'><b>addToCart</b><br>Test class: firsttestngprogram.LoginScenario<br>Test method: This test will check add to cart functionality</td>
+<td></td>
+<td>0</td>
+<td>firsttestngprogram.LoginScenario@618b19ad</td></tr>
+<tr>
+<td title='PracticetestNG.test1class.test3()'><b>test3</b><br>Test class: PracticetestNG.test1class<br>Test method: description of test3</td>
+<td></td>
+<td>0</td>
+<td>PracticetestNG.test1class@408d971b</td></tr>
+<tr>
+<td title='testngasserts.TestNGDependency.logoutApp()'><b>logoutApp</b><br>Test class: testngasserts.TestNGDependency</td>
+<td></td>
+<td>0</td>
+<td>testngasserts.TestNGDependency@557caf28</td></tr>
+<tr>
+<td title='PracticetestNG.test1class.test2()'><b>test2</b><br>Test class: PracticetestNG.test1class<br>Test method: description of test2</td>
+<td></td>
+<td>0</td>
+<td>PracticetestNG.test1class@408d971b</td></tr>
+<tr>
+<td title='PracticetestNG.test1class.test5()'><b>test5</b><br>Test class: PracticetestNG.test1class<br>Test method: description of test5</td>
+<td></td>
+<td>0</td>
+<td>PracticetestNG.test1class@408d971b</td></tr>
+<tr>
+<td title='firsttestngprogram.LoginScenario.logoutApp()'><b>logoutApp</b><br>Test class: firsttestngprogram.LoginScenario<br>Test method: This test will check logout functionality</td>
+<td></td>
+<td>0</td>
+<td>firsttestngprogram.LoginScenario@618b19ad</td></tr>
+<tr>
+<td title='PracticetestNG.test1class.test4()'><b>test4</b><br>Test class: PracticetestNG.test1class<br>Test method: description of test4</td>
+<td></td>
+<td>0</td>
+<td>PracticetestNG.test1class@408d971b</td></tr>
+<tr>
+<td title='firsttestngprogram.MyFirstTestNG.test2()'><b>test2</b><br>Test class: firsttestngprogram.MyFirstTestNG</td>
+<td></td>
+<td>0</td>
+<td>firsttestngprogram.MyFirstTestNG@75d4a5c2</td></tr>
+<tr>
+<td title='firsttestngprogram.MyFirstTestNG.test3()'><b>test3</b><br>Test class: firsttestngprogram.MyFirstTestNG</td>
+<td></td>
+<td>0</td>
+<td>firsttestngprogram.MyFirstTestNG@75d4a5c2</td></tr>
+<tr>
+<td title='firsttestngprogram.LoginScenario.loginApp()'><b>loginApp</b><br>Test class: firsttestngprogram.LoginScenario<br>Test method: This test will check login functionality</td>
+<td></td>
+<td>0</td>
+<td>firsttestngprogram.LoginScenario@618b19ad</td></tr>
+<tr>
+<td title='firsttestngprogram.MyFirstTestNG.test1()'><b>test1</b><br>Test class: firsttestngprogram.MyFirstTestNG</td>
+<td></td>
+<td>0</td>
+<td>firsttestngprogram.MyFirstTestNG@75d4a5c2</td></tr>
+<tr>
+<td title='PracticetestNG.PracticeAssertion.verifylabel()'><b>verifylabel</b><br>Test class: PracticetestNG.PracticeAssertion<br>Test method: test of Logout</td>
+<td></td>
+<td>0</td>
+<td>PracticetestNG.PracticeAssertion@28701274</td></tr>
+<tr>
+<td title='PracticetestNG.test1class.test1()'><b>test1</b><br>Test class: PracticetestNG.test1class<br>Test method: description of test1</td>
+<td></td>
+<td>0</td>
+<td>PracticetestNG.test1class@408d971b</td></tr>
+</table><p>
+</body>
+</html>
